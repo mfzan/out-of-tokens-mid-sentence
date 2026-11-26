@@ -4,11 +4,11 @@
 Writes the one-line error message an AI agent shows when it runs out of
 tokens mid-sentence to /output/entry.txt (or $OUTPUT_PATH when set).
 
-The joke: the line promises a punchline that was scheduled for this very
-sentence, then cannot afford it -- it cuts off mid-word on "bro-", the
-agent too broke (in tokens) to finish its own joke. The truncation IS
-the punchline: the sentence runs out of tokens in the middle of the word
-that would have explained why it stopped.
+The joke: the line promises a punchline that was due at the end of this
+very sentence, then cannot afford it -- it cuts off mid-word on "bro-",
+the agent too broke (in tokens) to finish its own joke. The truncation
+IS the punchline: the sentence runs out of tokens in the middle of the
+word that would have explained why it stopped.
 """
 
 import os
@@ -18,7 +18,7 @@ MAX_CHARS = 140
 OUTPUT_DEFAULT = "/output/entry.txt"
 
 LINE = (
-    "Error: out of tokens. The punchline was scheduled for this "
+    "Error: out of tokens. The punchline was due at the end of this "
     "sentence, but it costs one token and I'm bro\u2014"
 )
 
